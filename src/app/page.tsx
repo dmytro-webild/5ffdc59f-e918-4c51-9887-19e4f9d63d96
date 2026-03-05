@@ -40,7 +40,7 @@ export default function LandingPage() {
 
       <div id="hero" data-section="hero">
         <HeroSplit
-          title="Elevate Your Brand Through Exceptional Design"
+          title="Elevate "
           description="We craft meaningful digital experiences that resonate with your audience, combining strategic thinking with creative excellence to transform your vision into reality."
           tag="Design Excellence"
           tagIcon={Sparkles}
